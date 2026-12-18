@@ -1,4 +1,4 @@
-# Michael Wiik
+# Michael Slettjord Wiik
 
 Product Lead at Sikri for **Samsvar** (AI-native internal control and quality management for the Norwegian public sector) and **PixEdit** (automated document processing).
 
